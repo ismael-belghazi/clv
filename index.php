@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-<div id="blou"></div>
-=======
 <?php
 define('LOTS_FILE', 'lots.json');
 define('PARTICIPANTS_FILE', 'participants.json');
@@ -49,4 +46,3 @@ print_r($lots);
 
 echo "Participants chargés :\n";
 print_r($participants);
->>>>>>> 13de78e45c93d01bc469c024723c57f74854c5cf
