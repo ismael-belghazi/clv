@@ -1,0 +1,32 @@
+$lots = [
+    ["jour" => 1, "nom" => "Carte cadeau Amazon", "gagnants" => []],
+    ["jour" => 2, "nom" => "Celebration *4", "gagnants" => []],
+    ["jour" => 3, "nom" => "Hébergement cloud Pulses Herbeg", "gagnants" => []],
+    ["jour" => 4, "nom" => "Kit Raspberry Pico", "gagnants" => []],
+    ["jour" => 5, "nom" => "Multimètre", "gagnants" => []],
+    ["jour" => 6, "nom" => "Pochette ordinateur portable", "gagnants" => []],
+    ["jour" => 7, "nom" => "JBL Tune 510BT", "gagnants" => []],
+    ["jour" => 8, "nom" => "Kit Arduino", "gagnants" => []],
+    ["jour" => 9, "nom" => "ESP32 Kit", "gagnants" => []],
+    ["jour" => 10, "nom" => "(Lot UPJV+Chocolat) et (Lot INSSET+Chocolat)", "gagnants" => []],
+    ["jour" => 11, "nom" => "Fer à souder", "gagnants" => []],
+    ["jour" => 12, "nom" => "Tournevis de précision électrique", "gagnants" => []],
+    ["jour" => 13, "nom" => "Casque Bluetooth sans fil", "gagnants" => []],
+    ["jour" => 14, "nom" => "Souris et clavier sans fil", "gagnants" => []],
+    ["jour" => 15, "nom" => "Disque dur", "gagnants" => []],
+    ["jour" => 16, "nom" => "Montre connectée", "gagnants" => []],
+    ["jour" => 17, "nom" => "Batterie externe", "gagnants" => []],
+    ["jour" => 18, "nom" => "Raspberry Pi 3", "gagnants" => []],
+    ["jour" => 19, "nom" => "Kit Arduino Asso", "gagnants" => []],
+    ["jour" => 20, "nom" => "Écouteurs JBL", "gagnants" => []],
+    ["jour" => 21, "nom" => "Arduino R4 WiFi + Kit Arduino Étudiant", "gagnants" => []],
+    ["jour" => 22, "nom" => "Hébergement web chez Pulses Herberg", "gagnants" => []],
+    ["jour" => 23, "nom" => "Carte cadeau Fnac", "gagnants" => []],
+    ["jour" => 24, "nom" => "Raspberry Pi 4", "gagnants" => []],
+];
+
+
+$participants = [
+    ["id" => 1, "nom" => "abcdefghijklmnop", "prenom" => "qrstuvwxyz", "email" => "alphabet@gmail.com"],
+    ["id" => 2, "nom" => "bloup", "prenom" => "puolb", "email" => "bloup.p@gmail.com"]
+];
