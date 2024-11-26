@@ -106,7 +106,7 @@
     {
         "id": 10,
         "nom": "Verchain",
-        "prenom": "Rapha\u00ebl",
+        "prenom": "Raphael",
         "aGagne": false,
         "categorie": [
             1,
@@ -119,7 +119,11 @@
     {
         "id": 11,
         "nom": "Lorthois",
+<<<<<<< Updated upstream
         "prenom": "Aur\u00e9lien",
+=======
+        "prenom": "Aurelien",
+>>>>>>> Stashed changes
         "aGagne": false,
         "categorie": [
             1,
