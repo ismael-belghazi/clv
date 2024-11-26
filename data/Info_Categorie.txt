@@ -1,0 +1,4 @@
+1 -> Electronique (Soudure, Arduino, Raspberry Pi...),
+2 -> Objet informatique & Cloud (clavier souris, batterie externe, services,...)
+3 -> Mécanique & Robotique (Kit robotique, tournevis,...)
+4 -> Nourriture et carte cadeau

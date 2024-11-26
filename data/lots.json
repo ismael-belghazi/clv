@@ -1,122 +1,146 @@
 [
     {
-        "jour": 1,
+        "numero": 1,
         "nom": "Carte cadeau Amazon",
-        "gagnants": []
+        "categorie": [4],
+        "Nbr_gagnants": 1
     },
     {
-        "jour": 2,
-        "nom": "Celebration *4",
-        "gagnants": []
+        "numero": 2,
+        "nom": "Celebration *4 + Cité des sciences",
+        "categorie": [4],
+        "Nbr_gagnants": 5
     },
     {
-        "jour": 3,
+        "numero": 3,
         "nom": "Hébergement cloud Pulses Herbeg",
-        "gagnants": []
+        "categorie": [2],
+        "Nbr_gagnants": 1
     },
     {
-        "jour": 4,
+        "numero": 4,
         "nom": "Kit Raspberry Pico",
-        "gagnants": []
+        "categorie": [1],
+        "Nbr_gagnants": 1
     },
     {
-        "jour": 5,
+        "numero": 5,
         "nom": "Multimètre",
-        "gagnants": []
+        "categorie": [1],
+        "Nbr_gagnants": 1
     },
     {
-        "jour": 6,
+        "numero": 6,
         "nom": "Pochette ordinateur portable",
-        "gagnants": []
+        "categorie": [2],
+        "Nbr_gagnants": 1
     },
     {
-        "jour": 7,
+        "numero": 7,
         "nom": "JBL Tune 510BT",
-        "gagnants": []
+        "categorie": [2],
+        "Nbr_gagnants": 1
     },
     {
-        "jour": 8,
+        "numero": 8,
         "nom": "Kit Arduino",
-        "gagnants": []
+        "categorie": [1],
+        "Nbr_gagnants": 1
     },
     {
-        "jour": 9,
+        "numero": 9,
         "nom": "ESP32 Kit",
-        "gagnants": []
+        "categorie": [1],
+        "Nbr_gagnants": 1
     },
     {
-        "jour": 10,
+        "numero": 10,
         "nom": "(Lot UPJV+Chocolat) et (Lot INSSET+Chocolat)",
-        "gagnants": []
+        "categorie": [4],
+        "Nbr_gagnants": 2
     },
     {
-        "jour": 11,
+        "numero": 11,
         "nom": "Fer à souder",
-        "gagnants": []
+        "categorie": [1],
+        "Nbr_gagnants": 1
     },
     {
-        "jour": 12,
+        "numero": 12,
         "nom": "Tournevis de précision électrique",
-        "gagnants": []
+        "categorie": [3],
+        "Nbr_gagnants": 1
     },
     {
-        "jour": 13,
+        "numero": 13,
         "nom": "Casque Bluetooth sans fil",
-        "gagnants": []
+        "categorie": [2],
+        "Nbr_gagnants": 1
     },
     {
-        "jour": 14,
+        "numero": 14,
         "nom": "Souris et clavier sans fil",
-        "gagnants": []
+        "categorie": [2],
+        "Nbr_gagnants": 1
     },
     {
-        "jour": 15,
+        "numero": 15,
         "nom": "Disque dur",
-        "gagnants": []
+        "categorie": [2],
+        "Nbr_gagnants": 1
     },
     {
-        "jour": 16,
+        "numero": 16,
         "nom": "Montre connectée",
-        "gagnants": []
+        "categorie": [2],
+        "Nbr_gagnants": 1
     },
     {
-        "jour": 17,
+        "numero": 17,
         "nom": "Batterie externe",
-        "gagnants": []
+        "categorie": [2],
+        "Nbr_gagnants": 1
     },
     {
-        "jour": 18,
+        "numero": 18,
         "nom": "Raspberry Pi 3",
-        "gagnants": []
+        "categorie": [1],
+        "Nbr_gagnants": 1
     },
     {
-        "jour": 19,
+        "numero": 19,
         "nom": "Kit Arduino Asso",
-        "gagnants": []
+        "categorie": [1],
+        "Nbr_gagnants": 1
     },
     {
-        "jour": 20,
+        "numero": 20,
         "nom": "Écouteurs JBL",
-        "gagnants": []
+        "categorie": [2],
+        "Nbr_gagnants": 1
     },
     {
-        "jour": 21,
+        "numero": 21,
         "nom": "Arduino R4 WiFi + Kit Arduino Étudiant",
-        "gagnants": []
+        "categorie": [1],
+        "Nbr_gagnants": 1
     },
     {
-        "jour": 22,
+        "numero": 22,
         "nom": "Hébergement web chez Pulses Herberg",
-        "gagnants": []
+        "categorie": [2],
+        "Nbr_gagnants": 1
     },
     {
-        "jour": 23,
+        "numero": 23,
         "nom": "Carte cadeau Fnac",
-        "gagnants": []
+        "categorie": [4],
+        "Nbr_gagnants": 1
     },
     {
-        "jour": 24,
+        "numero": 24,
         "nom": "Raspberry Pi 4",
-        "gagnants": []
+        "categorie": [1],
+        "Nbr_gagnants": 1
     }
 ]
