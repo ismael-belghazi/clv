@@ -1,26 +1,82 @@
 [
     {
         "id": 1,
-        "nom": "Dupont",
-        "prenom": "Pierre",
-        "aGagne": false
+        "nom": "Mourou",
+        "prenom": "Hiba",
+        "aGagne": false,
+        "categorie": [2],
+        "email": "Mourouhiba@gmail.com"
     },
     {
         "id": 2,
-        "nom": "Durand",
-        "prenom": "Marie",
-        "aGagne": false
+        "nom": "Taine",
+        "prenom": "Yoni",
+        "aGagne": false,
+        "categorie": [1,2,3],
+        "email": "taine.yoni@gmail.com"
     },
     {
         "id": 3,
-        "nom": "Lemoine",
-        "prenom": "Jacques",
-        "aGagne": false
+        "nom": "Hauet",
+        "prenom": "Eliot",
+        "aGagne": false,
+        "categorie": [1,4],
+        "email": "ehauet5@gmail.com"
     },
     {
         "id": 4,
-        "nom": "Martin",
-        "prenom": "Sophie",
-        "aGagne": false
+        "nom": "Vesleau",
+        "prenom": "Tom",
+        "aGagne": false,
+        "categorie": [1,2,3],
+        "email": "tom.vesleau@gmail.com"
+    },
+    {
+        "id": 5,
+        "nom": "Elenga Ngaporo",
+        "prenom": "Mwalenga Paule Precieuse",
+        "aGagne": false,
+        "categorie": [1,2,3,4],
+        "email": "mwalengaofficial@gmail.com"
+    },
+    {
+        "id": 6,
+        "nom": "Messad",
+        "prenom": "Tinhinane",
+        "aGagne": false,
+        "categorie": [1,4],
+        "email": "tinhinane2005messad@gmail.com"
+    },
+    {
+        "id": 7,
+        "nom": "Poty",
+        "prenom": "Marie",
+        "aGagne": false,
+        "categorie": [2,4],
+        "email": "marie.poty21@yahoo.com"
+    },
+    {
+        "id": 8,
+        "nom": "Marit",
+        "prenom": "Hugo",
+        "aGagne": false,
+        "categorie": [2,4],
+        "email": "marithugo0@gmail.com"
+    },
+    {
+        "id": 9,
+        "nom": "Fenioux",
+        "prenom": "Alexis",
+        "aGagne": false,
+        "categorie": [1,2,3,4],
+        "email": "feniouxalexis@gmail.com"
+    },
+    {
+        "id": 10,
+        "nom": "Verchain",
+        "prenom": "Raphaël",
+        "aGagne": false,
+        "categorie": [1,2,3,4],
+        "email": "raphaelverchain@gmail.com"
     }
 ]
