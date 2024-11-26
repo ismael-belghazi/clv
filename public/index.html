@@ -3,16 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Roue de la Fortune</title>
+    <title>Calendrier de l'avant</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1>Roue de la Fortune</h1>
-    <canvas id="wheel" width="500" height="500"></canvas>
-    <div id="lot-name">Lot du jour: </div>
-    <div id="winner-name">Gagnant: </div>
-    <button id="emergency-button">Lancer la roue</button>
-
+    <header>
+        <img src="../logo/clubelec_logo_black_white-bg.png" alt="Logo" id="logoclub">
+        <img src="../logo/logo_no_bg.png" alt="Logo" id="logo">
+        <h1>Calendrier de l'avant</h1>
+        <img src="../logo/upjv-bleu.png" alt="Logo" id="logo">
+    </header>
+    <main>
+        <canvas id="wheel" width="500" height="500"></canvas>
+        <div id="lot-name">Lot du jour : <span id="current-lot">À définir</span></div>
+        <div id="winner-name">Gagnant : <span id="current-winner">À définir</span></div>
+        <button id="emergency-button">Lancer la roue</button>
+    </main>
+    <footer>
+        <h2>Sponsors</h2>
+        <div id="sponsors">
+            <img src="sponsor1.png" alt="Sponsor 1">
+            <img src="sponsor2.png" alt="Sponsor 2">
+            <img src="sponsor3.png" alt="Sponsor 3">
+        </div>
+    </footer>
     <script src="script.js"></script>
 </body>
 </html>
