@@ -3,34 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Roue des Gagnants</title>
+    <title>Roue de la Fortune</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="container">
-        <h1>Roue des Gagnants</h1>
-        <div id="lot-name-display" class="lot-name-display">
-            <strong>Lot du jour :</strong> <span id="lot-name">Chargement...</span>
-        </div>
-        <div class="wheel-container" style="position: relative;">
-            <canvas id="wheel" width="500" height="500"></canvas>
-            <div id="cursor" style="
-                position: absolute;
-                top: 0;
-                left: 50%;
-                transform: translate(-50%, -10%);
-                width: 20px;
-                height: 40px;
-                background: red;
-                clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
-            "></div>
-        </div>
-        
-        <div id="winner-display">
-            <p><strong>Gagnant du jour :</strong> <span id="winner-name">Aucun</span></p>
-        </div>
-        <button id="emergency-button" class="emergency-button">Lancer la roue d'urgence</button>
-    </div>
+    <h1>Roue de la Fortune</h1>
+    <canvas id="wheel" width="500" height="500"></canvas>
+    <div id="lot-name">Lot du jour: </div>
+    <div id="winner-name">Gagnant: </div>
+    <button id="emergency-button">Lancer la roue</button>
+
     <script src="script.js"></script>
 </body>
 </html>
