@@ -15,7 +15,7 @@
         "id": 3,
         "nom": "Lemoine",
         "prenom": "Jacques",
-        "aGagne": true
+        "aGagne": false
     },
     {
         "id": 4,
