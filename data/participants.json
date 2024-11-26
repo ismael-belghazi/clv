@@ -78,5 +78,53 @@
         "aGagne": false,
         "categorie": [1,2,3,4],
         "email": "raphaelverchain@gmail.com"
+    },
+    {
+        "id": 11,
+        "nom": "Lorthois",
+        "prenom": "Aurélien",
+        "aGagne": false,
+        "categorie": [1,2,3,4],
+        "email": "aurelien.lorthois@u-picardie.fr"
+    },
+    {
+        "id": 12,
+        "nom": "Belghazi",
+        "prenom": "Ismael",
+        "aGagne": false,
+        "categorie": [1,2,3],
+        "email": "ismaelbelghazi@yahoo.com"
+    },
+    {
+        "id": 13,
+        "nom": "Duval",
+        "prenom": "Ludovic",
+        "aGagne": false,
+        "categorie": [1,2,3,4],
+        "email": "ludo.duval02@gmail.com"
+    },
+    {
+        "id": 14,
+        "nom": "Kryzek",
+        "prenom": "Lucas",
+        "aGagne": false,
+        "categorie": [1,2,3,4],
+        "email": "lucas.kryzek28@gmail.com"
+    },
+    {
+        "id": 15,
+        "nom": "Lancelin",
+        "prenom": "Amelia",
+        "aGagne": false,
+        "categorie": [2,4],
+        "email": "amelia.lancelin@u-picardie.fr"
+    },
+    {
+        "id": 16,
+        "nom": "Villarreal",
+        "prenom": "Zohra",
+        "aGagne": false,
+        "categorie": [1,2],
+        "email": "zohra.villarreal@gmail.com"
     }
 ]
