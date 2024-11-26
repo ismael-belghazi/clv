@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    text-align: center;
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #ff7043;
+}
+
+.lot-name-display {
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.wheel-container {
+    margin: 20px auto;
+    position: relative;
+}
+
+#wheel {
+    border: 5px solid #ff7043;
+    border-radius: 50%;
+}
+
+#winner-display {
+    margin-top: 20px;
+}
+
+#winner-name {
+    color: #4CAF50;
+    font-weight: bold;
+}

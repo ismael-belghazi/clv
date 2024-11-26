@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "nom": "Dupont",
+        "prenom": "Pierre",
+        "aGagne": false
+    },
+    {
+        "id": 2,
+        "nom": "Durand",
+        "prenom": "Marie",
+        "aGagne": false
+    },
+    {
+        "id": 3,
+        "nom": "Lemoine",
+        "prenom": "Jacques",
+        "aGagne": true
+    },
+    {
+        "id": 4,
+        "nom": "Martin",
+        "prenom": "Sophie",
+        "aGagne": false
+    }
+]
