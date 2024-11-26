@@ -119,11 +119,7 @@
     {
         "id": 11,
         "nom": "Lorthois",
-<<<<<<< Updated upstream
-        "prenom": "Aur\u00e9lien",
-=======
         "prenom": "Aurelien",
->>>>>>> Stashed changes
         "aGagne": false,
         "categorie": [
             1,
