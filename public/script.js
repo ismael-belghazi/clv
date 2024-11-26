@@ -3,7 +3,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const ctx = canvas.getContext('2d');
     const lotNameDisplay = document.getElementById('lot-name');
     const winnerNameDisplay = document.getElementById('winner-name');
-    const spinButton = document.getElementById('emergency-button');
+    const testButton = document.getElementById('test-button'); // Bouton temporaire pour tester a suprimée avant le 1 decembre les bebou
 
     let participants = [];
     let lot = {};
@@ -11,49 +11,57 @@ document.addEventListener('DOMContentLoaded', function() {
     let isSpinning = false;
     let winners = [];
 
-    // Charger les participants depuis un fichier JSON
-    function loadParticipants() {
-        return fetch('../data/participants.json')
-            .then(response => response.json())
-            .then(data => {
-                participants = data;
-                drawWheel();  // Redessiner la roue après avoir chargé les participants
-            })
-            .catch(error => console.error('Erreur lors du chargement des participants:', error));
-    }
 
-    // Charger le lot depuis un fichier JSON
+    function loadParticipants() {
+        return fetch('../server/gagnant.php')  
+            .then(response => response.json())  
+            .then(data => {
+                if (Array.isArray(data)) {
+                    participants = data;
+                } else {
+                    console.error("Les données récupérées ne sont pas un tableau.", data);
+                    participants = [];  
+                }
+                drawWheel();  
+            })
+            .catch(error => {
+                console.error('Erreur lors du chargement des participants:', error);
+                participants = [];  
+            });
+    }
+    
+    
+
     function loadLot() {
-        return fetch('../data/lots.json')
+        return fetch('../server/lots.php')
             .then(response => response.json())
             .then(data => {
-                lot = data[0];  // Supposons qu'il n'y a qu'un lot pour simplifier
+                lot = data;
                 lotNameDisplay.textContent = `Lot du jour: ${lot.nom} (${lot.Nbr_gagnants} gagnant(s))`;
             })
             .catch(error => console.error('Erreur lors du chargement du lot:', error));
     }
 
-    // Dessiner la roue avec les participants
     function drawWheel() {
-        const numParticipants = participants.length;
+        const numParticipants = participants.filter(p => p.aGagne === false).length; 
         const arcSize = (2 * Math.PI) / numParticipants;
         const radius = canvas.width / 2;
 
         ctx.clearRect(0, 0, canvas.width, canvas.height);
 
-        // Dessiner les segments
         participants.forEach((participant, i) => {
+            if (participant.aGagne) return; 
+
             const startAngle = currentAngle + i * arcSize;
             const endAngle = startAngle + arcSize;
 
             ctx.beginPath();
             ctx.moveTo(radius, radius);
             ctx.arc(radius, radius, radius, startAngle, endAngle);
-            ctx.fillStyle = i % 2 === 0 ? '#f0a' : '#0af';  // Couleurs alternées
+            ctx.fillStyle = i % 2 === 0 ? '#f0a' : '#0af';  
             ctx.fill();
             ctx.stroke();
 
-            // Ajouter le texte pour chaque participant
             ctx.save();
             ctx.translate(radius, radius);
             ctx.rotate(startAngle + arcSize / 2);
@@ -64,33 +72,48 @@ document.addEventListener('DOMContentLoaded', function() {
             ctx.restore();
         });
 
-        // Dessiner la flèche de la roue
         drawArrow();
     }
 
-    // Dessiner la flèche pointant vers le bas
     function drawArrow() {
         ctx.save();
-        ctx.translate(canvas.width / 2, 20);  // Positionner la flèche en haut de la roue
-        ctx.rotate(Math.PI);  // Faire pointer la flèche vers le bas
+        ctx.translate(canvas.width / 2, 20);  
+        ctx.rotate(Math.PI);  
         ctx.beginPath();
         ctx.moveTo(0, 0);
-        ctx.lineTo(0, -30);  // Longueur de la flèche
+        ctx.lineTo(0, -30);  
         ctx.lineWidth = 4;
         ctx.strokeStyle = 'red';
         ctx.stroke();
         ctx.restore();
     }
 
-    // Lancer la roue
+    function startAutomaticSpin() {
+        const now = new Date();
+        const nextSpinTime = new Date();
+        nextSpinTime.setHours(16, 0, 0, 0);  // Fixer l'heure de lancement à 16h
+
+        if (now >= nextSpinTime) {
+            spinWheel();  // Si l'heure actuelle est déjà 16h ou après, lancer immédiatement la roue
+        }
+
+        const delay = nextSpinTime - now;
+
+        setTimeout(() => {
+            spinWheel();  // Lancer la roue à 16h
+            setInterval(spinWheel, 24 * 60 * 60 * 1000);  //heure demarrage roue
+        }, delay);
+    }
+
+
     function spinWheel() {
-        if (isSpinning) return;
+        if (isSpinning || participants.length === 0) return;
 
         isSpinning = true;
         let numWinners = lot.Nbr_gagnants;
-        winners = [];  // Réinitialiser les gagnants
+        winners = [];  
 
-        const spinTime = 3000;  // Durée de l'animation (3 secondes)
+        const spinTime = 3000;  
         const startTime = Date.now();
 
         function animate() {
@@ -101,7 +124,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 return;
             }
 
-            currentAngle += 0.05;  // Vitesse de rotation
+            currentAngle += 0.05;  
             drawWheel();
             requestAnimationFrame(animate);
         }
@@ -109,37 +132,37 @@ document.addEventListener('DOMContentLoaded', function() {
         requestAnimationFrame(animate);
     }
 
-    // Déterminer les gagnants
     function determineWinners(numWinners) {
-        const numParticipants = participants.length;
+        const numParticipants = participants.filter(p => p.aGagne === false).length;
 
-        // Sélectionner aléatoirement les gagnants
         while (winners.length < numWinners) {
             const winnerIndex = Math.floor(Math.random() * numParticipants);
             const winner = participants[winnerIndex];
-            if (!winners.includes(winner)) {
+            if (!winners.includes(winner) && winner.aGagne === false) {
                 winners.push(winner);
+                participants[participants.indexOf(winner)].aGagne = true;  
             }
         }
 
-        displayWinners();
-    }
-
-    // Afficher les gagnants
-    function displayWinners() {
-        const winnerNames = winners.map(winner => `${winner.prenom} ${winner.nom}`).join(', ');
-        winnerNameDisplay.textContent = `Gagnant(s): ${winnerNames}`;
-    }
-
-    // Écouter le clic du bouton pour lancer la roue
-    spinButton.addEventListener('click', spinWheel);
-
-    // Charger les données (participants et lot)
-    Promise.all([loadParticipants(), loadLot()])
-        .then(() => {
-            console.log('Données chargées avec succès');
+        fetch('../server/gagnant.php', {
+            method: 'POST',
+            body: JSON.stringify({ ids: winners.map(w => w.id) }),
+            headers: {
+                'Content-Type': 'application/json',
+            }
         })
-        .catch(error => {
-            console.error('Erreur lors du chargement des données:', error);
-        });
+        .then(() => {
+            winnerNameDisplay.textContent = `Gagnants: ${winners.map(w => `${w.prenom} ${w.nom}`).join(', ')}`;
+            drawWheel();  
+        })
+        .catch(error => console.error('Erreur lors de l\'enregistrement des gagnants:', error));
+    }
+
+    testButton.addEventListener('click', function() {
+        spinWheel();
+    });
+
+    loadParticipants();
+    loadLot();
+    startAutomaticSpin();
 });
