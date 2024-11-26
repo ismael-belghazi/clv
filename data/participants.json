@@ -119,9 +119,14 @@
     {
         "id": 11,
         "nom": "Lorthois",
-        "prenom": "Aurélien",
+        "prenom": "Aur\u00e9lien",
         "aGagne": false,
-        "categorie": [1,2,3,4],
+        "categorie": [
+            1,
+            2,
+            3,
+            4
+        ],
         "email": "aurelien.lorthois@u-picardie.fr"
     },
     {
@@ -129,7 +134,11 @@
         "nom": "Belghazi",
         "prenom": "Ismael",
         "aGagne": false,
-        "categorie": [1,2,3],
+        "categorie": [
+            1,
+            2,
+            3
+        ],
         "email": "ismaelbelghazi@yahoo.com"
     },
     {
@@ -137,7 +146,12 @@
         "nom": "Duval",
         "prenom": "Ludovic",
         "aGagne": false,
-        "categorie": [1,2,3,4],
+        "categorie": [
+            1,
+            2,
+            3,
+            4
+        ],
         "email": "ludo.duval02@gmail.com"
     },
     {
@@ -145,7 +159,12 @@
         "nom": "Kryzek",
         "prenom": "Lucas",
         "aGagne": false,
-        "categorie": [1,2,3,4],
+        "categorie": [
+            1,
+            2,
+            3,
+            4
+        ],
         "email": "lucas.kryzek28@gmail.com"
     },
     {
@@ -153,7 +172,10 @@
         "nom": "Lancelin",
         "prenom": "Amelia",
         "aGagne": false,
-        "categorie": [2,4],
+        "categorie": [
+            2,
+            4
+        ],
         "email": "amelia.lancelin@u-picardie.fr"
     },
     {
@@ -161,7 +183,10 @@
         "nom": "Villarreal",
         "prenom": "Zohra",
         "aGagne": false,
-        "categorie": [1,2],
+        "categorie": [
+            1,
+            2
+        ],
         "email": "zohra.villarreal@gmail.com"
     }
 ]
