@@ -1,33 +1,22 @@
 <?php
 $participants = json_decode(file_get_contents("../data/participants.json"), true);
-
-$today = date("Y-m-d");
-
 $winnersFile = "../data/gagnant.json";
 
-if (file_exists($winnersFile)) {
-    $winners = json_decode(file_get_contents($winnersFile), true);
-} else {
-    $winners = [];
-}
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    $data = json_decode(file_get_contents("php://input"), true);
+    $winnerId = $data['id'];
 
-if (isset($winners[$today])) {
-    $winnerId = $winners[$today];
-} else {
-    $dayIndex = date("z") % count($participants);
-    $winner = $participants[$dayIndex];
-
-    while ($winner["aGagne"]) {
-        $dayIndex = ($dayIndex + 1) % count($participants);
-        $winner = $participants[$dayIndex];
+    foreach ($participants as &$participant) {
+        if ($participant['id'] == $winnerId) {
+            $participant['aGagne'] = true;
+        }
     }
 
-    $participants[$dayIndex]["aGagne"] = true;
     file_put_contents("../data/participants.json", json_encode($participants, JSON_PRETTY_PRINT));
-
-    $winners[$today] = $winner["id"];
+    $today = date("Y-m-d");
+    $winners = file_exists($winnersFile) ? json_decode(file_get_contents($winnersFile), true) : [];
+    $winners[$today] = $winnerId;
     file_put_contents($winnersFile, json_encode($winners, JSON_PRETTY_PRINT));
-    $winnerId = $winner["id"];
 }
 
 header("Content-Type: application/json");
