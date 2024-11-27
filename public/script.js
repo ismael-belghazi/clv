@@ -3,7 +3,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const ctx = canvas.getContext('2d');
     const lotNameDisplay = document.getElementById('lot-name');
     const winnerNameDisplay = document.getElementById('winner-name');
-    const testButton = document.getElementById('test-button'); // Bouton temporaire pour tester a suprimée avant le 1 decembre les bebou
+    const testButton = document.getElementById('testButton'); // Bouton temporaire pour tester a suprimée avant le 1 decembre les bebou
 
     let participants = [];
     let lot = {};
