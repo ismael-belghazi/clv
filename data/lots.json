@@ -2,145 +2,145 @@
     {
         "numero": 1,
         "nom": "Carte cadeau Amazon",
-        "categorie": [4],
+        "categorie": 4,
         "Nbr_gagnants": 1
     },
     {
         "numero": 2,
         "nom": "Celebration *4 + Cité des sciences",
-        "categorie": [4],
+        "categorie": 4,
         "Nbr_gagnants": 5
     },
     {
         "numero": 3,
         "nom": "Hébergement cloud Pulses Herbeg",
-        "categorie": [2],
+        "categorie": 2,
         "Nbr_gagnants": 1
     },
     {
         "numero": 4,
         "nom": "Kit Raspberry Pico",
-        "categorie": [1],
+        "categorie": 1,
         "Nbr_gagnants": 1
     },
     {
         "numero": 5,
         "nom": "Multimètre",
-        "categorie": [1],
+        "categorie": 1,
         "Nbr_gagnants": 1
     },
     {
         "numero": 6,
         "nom": "Pochette ordinateur portable",
-        "categorie": [2],
+        "categorie": 2,
         "Nbr_gagnants": 1
     },
     {
         "numero": 7,
         "nom": "JBL Tune 510BT",
-        "categorie": [2],
+        "categorie": 2,
         "Nbr_gagnants": 1
     },
     {
         "numero": 8,
         "nom": "Kit Arduino",
-        "categorie": [1],
+        "categorie": 1,
         "Nbr_gagnants": 1
     },
     {
         "numero": 9,
         "nom": "ESP32 Kit",
-        "categorie": [1],
+        "categorie": 1,
         "Nbr_gagnants": 1
     },
     {
         "numero": 10,
         "nom": "(Lot UPJV+Chocolat) et (Lot INSSET+Chocolat)",
-        "categorie": [4],
+        "categorie": 4,
         "Nbr_gagnants": 2
     },
     {
         "numero": 11,
         "nom": "Fer à souder",
-        "categorie": [1],
+        "categorie": 1,
         "Nbr_gagnants": 1
     },
     {
         "numero": 12,
         "nom": "Tournevis de précision électrique",
-        "categorie": [3],
+        "categorie": 3,
         "Nbr_gagnants": 1
     },
     {
         "numero": 13,
         "nom": "Casque Bluetooth sans fil",
-        "categorie": [2],
+        "categorie": 2,
         "Nbr_gagnants": 1
     },
     {
         "numero": 14,
         "nom": "Souris et clavier sans fil",
-        "categorie": [2],
+        "categorie": 2,
         "Nbr_gagnants": 1
     },
     {
         "numero": 15,
         "nom": "Disque dur",
-        "categorie": [2],
+        "categorie": 2,
         "Nbr_gagnants": 1
     },
     {
         "numero": 16,
         "nom": "Montre connectée",
-        "categorie": [2],
+        "categorie": 2,
         "Nbr_gagnants": 1
     },
     {
         "numero": 17,
         "nom": "Batterie externe",
-        "categorie": [2],
+        "categorie": 2,
         "Nbr_gagnants": 1
     },
     {
         "numero": 18,
         "nom": "Raspberry Pi 3",
-        "categorie": [1],
+        "categorie": 1,
         "Nbr_gagnants": 1
     },
     {
         "numero": 19,
         "nom": "Kit Arduino Asso",
-        "categorie": [1],
+        "categorie": 1,
         "Nbr_gagnants": 1
     },
     {
         "numero": 20,
         "nom": "Écouteurs JBL",
-        "categorie": [2],
+        "categorie": 2,
         "Nbr_gagnants": 1
     },
     {
         "numero": 21,
         "nom": "Arduino R4 WiFi + Kit Arduino Étudiant",
-        "categorie": [1],
+        "categorie": 1,
         "Nbr_gagnants": 1
     },
     {
         "numero": 22,
         "nom": "Hébergement web chez Pulses Herberg",
-        "categorie": [2],
+        "categorie": 2,
         "Nbr_gagnants": 1
     },
     {
         "numero": 23,
         "nom": "Carte cadeau Fnac",
-        "categorie": [4],
+        "categorie": 4,
         "Nbr_gagnants": 1
     },
     {
         "numero": 24,
         "nom": "Raspberry Pi 4",
-        "categorie": [1],
+        "categorie": 1,
         "Nbr_gagnants": 1
     }
 ]
