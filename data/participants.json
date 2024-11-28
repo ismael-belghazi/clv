@@ -5,7 +5,10 @@
         "nom": "Mourou",
         "email": "Mourouhiba@gmail.com",
         "aGagne": false,
-        "categorie": [2]
+        "categorie": [
+            0,
+            2
+        ]
     },
     {
         "id": 2,
@@ -13,7 +16,12 @@
         "nom": "Taine",
         "email": "taine.yoni@gmail.com",
         "aGagne": false,
-        "categorie": [1, 2, 3]
+        "categorie": [
+            0,
+            1,
+            2,
+            3
+        ]
     },
     {
         "id": 3,
@@ -21,7 +29,11 @@
         "nom": "Hauet",
         "email": "ehauet5@gmail.com",
         "aGagne": false,
-        "categorie": [1, 4]
+        "categorie": [
+            0,
+            1,
+            4
+        ]
     },
     {
         "id": 4,
@@ -29,7 +41,12 @@
         "nom": "Vesleau",
         "email": "tom.vesleau@gmail.com",
         "aGagne": false,
-        "categorie": [1, 2, 3]
+        "categorie": [
+            0,
+            1,
+            2,
+            3
+        ]
     },
     {
         "id": 5,
@@ -37,7 +54,13 @@
         "nom": "Elenga Ngaporo",
         "email": "mwalengaofficial@gmail.com",
         "aGagne": false,
-        "categorie": [1, 2, 3, 4]
+        "categorie": [
+            0,
+            1,
+            2,
+            3,
+            4
+        ]
     },
     {
         "id": 6,
@@ -45,7 +68,11 @@
         "nom": "Messad",
         "email": "tinhinane2005messad@gmail.com",
         "aGagne": false,
-        "categorie": [1, 4]
+        "categorie": [
+            0,
+            1,
+            4
+        ]
     },
     {
         "id": 7,
@@ -53,7 +80,11 @@
         "nom": "Poty",
         "email": "marie.poty21@yahoo.com",
         "aGagne": false,
-        "categorie": [2, 4]
+        "categorie": [
+            0,
+            2,
+            4
+        ]
     },
     {
         "id": 8,
@@ -61,7 +92,11 @@
         "nom": "Marit",
         "email": "marithugo0@gmail.com",
         "aGagne": false,
-        "categorie": [2, 4]
+        "categorie": [
+            0,
+            2,
+            4
+        ]
     },
     {
         "id": 9,
@@ -69,7 +104,13 @@
         "nom": "Fenioux",
         "email": "feniouxalexis@gmail.com",
         "aGagne": false,
-        "categorie": [1, 2, 3, 4]
+        "categorie": [
+            0,
+            1,
+            2,
+            3,
+            4
+        ]
     },
     {
         "id": 10,
@@ -77,7 +118,13 @@
         "nom": "Verchain",
         "email": "raphaelverchain@gmail.com",
         "aGagne": false,
-        "categorie": [1, 2, 3, 4]
+        "categorie": [
+            0,
+            1,
+            2,
+            3,
+            4
+        ]
     },
     {
         "id": 11,
@@ -85,7 +132,13 @@
         "nom": "Lorthois",
         "email": "aurelien.lorthois@u-picardie.fr",
         "aGagne": false,
-        "categorie": [1, 2, 3, 4]
+        "categorie": [
+            0,
+            1,
+            2,
+            3,
+            4
+        ]
     },
     {
         "id": 12,
@@ -93,7 +146,12 @@
         "nom": "Belghazi",
         "email": "ismaelbelghazi@yahoo.com",
         "aGagne": false,
-        "categorie": [1, 2, 3]
+        "categorie": [
+            0,
+            1,
+            2,
+            3
+        ]
     },
     {
         "id": 13,
@@ -101,7 +159,13 @@
         "nom": "Duval",
         "email": "ludo.duval02@gmail.com",
         "aGagne": false,
-        "categorie": [1, 2, 3, 4]
+        "categorie": [
+            0,
+            1,
+            2,
+            3,
+            4
+        ]
     },
     {
         "id": 14,
@@ -109,7 +173,13 @@
         "nom": "Kryzek",
         "email": "lucas.kryzek28@gmail.com",
         "aGagne": false,
-        "categorie": [1, 2, 3, 4]
+        "categorie": [
+            0,
+            1,
+            2,
+            3,
+            4
+        ]
     },
     {
         "id": 15,
@@ -117,7 +187,11 @@
         "nom": "Lancelin",
         "email": "amelia.lancelin@u-picardie.fr",
         "aGagne": false,
-        "categorie": [2, 4]
+        "categorie": [
+            0,
+            2,
+            4
+        ]
     },
     {
         "id": 16,
@@ -125,6 +199,10 @@
         "nom": "Villarreal",
         "email": "zohra.villarreal@gmail.com",
         "aGagne": false,
-        "categorie": [1, 2]
+        "categorie": [
+            0,
+            1,
+            2
+        ]
     }
 ]
