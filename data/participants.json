@@ -1,192 +1,130 @@
 [
     {
         "id": 1,
-        "nom": "Mourou",
         "prenom": "Hiba",
+        "nom": "Mourou",
+        "email": "Mourouhiba@gmail.com",
         "aGagne": false,
-        "categorie": [
-            2
-        ],
-        "email": "Mourouhiba@gmail.com"
+        "categorie": [2]
     },
     {
         "id": 2,
-        "nom": "Taine",
         "prenom": "Yoni",
+        "nom": "Taine",
+        "email": "taine.yoni@gmail.com",
         "aGagne": false,
-        "categorie": [
-            1,
-            2,
-            3
-        ],
-        "email": "taine.yoni@gmail.com"
+        "categorie": [1, 2, 3]
     },
     {
         "id": 3,
-        "nom": "Hauet",
         "prenom": "Eliot",
+        "nom": "Hauet",
+        "email": "ehauet5@gmail.com",
         "aGagne": false,
-        "categorie": [
-            1,
-            4
-        ],
-        "email": "ehauet5@gmail.com"
+        "categorie": [1, 4]
     },
     {
         "id": 4,
-        "nom": "Vesleau",
         "prenom": "Tom",
+        "nom": "Vesleau",
+        "email": "tom.vesleau@gmail.com",
         "aGagne": false,
-        "categorie": [
-            1,
-            2,
-            3
-        ],
-        "email": "tom.vesleau@gmail.com"
+        "categorie": [1, 2, 3]
     },
     {
         "id": 5,
-        "nom": "Elenga Ngaporo",
         "prenom": "Mwalenga Paule Precieuse",
+        "nom": "Elenga Ngaporo",
+        "email": "mwalengaofficial@gmail.com",
         "aGagne": false,
-        "categorie": [
-            1,
-            2,
-            3,
-            4
-        ],
-        "email": "mwalengaofficial@gmail.com"
+        "categorie": [1, 2, 3, 4]
     },
     {
         "id": 6,
-        "nom": "Messad",
         "prenom": "Tinhinane",
+        "nom": "Messad",
+        "email": "tinhinane2005messad@gmail.com",
         "aGagne": false,
-        "categorie": [
-            1,
-            4
-        ],
-        "email": "tinhinane2005messad@gmail.com"
+        "categorie": [1, 4]
     },
     {
         "id": 7,
-        "nom": "Poty",
         "prenom": "Marie",
+        "nom": "Poty",
+        "email": "marie.poty21@yahoo.com",
         "aGagne": false,
-        "categorie": [
-            2,
-            4
-        ],
-        "email": "marie.poty21@yahoo.com"
+        "categorie": [2, 4]
     },
     {
         "id": 8,
-        "nom": "Marit",
         "prenom": "Hugo",
+        "nom": "Marit",
+        "email": "marithugo0@gmail.com",
         "aGagne": false,
-        "categorie": [
-            2,
-            4
-        ],
-        "email": "marithugo0@gmail.com"
+        "categorie": [2, 4]
     },
     {
         "id": 9,
-        "nom": "Fenioux",
         "prenom": "Alexis",
+        "nom": "Fenioux",
+        "email": "feniouxalexis@gmail.com",
         "aGagne": false,
-        "categorie": [
-            1,
-            2,
-            3,
-            4
-        ],
-        "email": "feniouxalexis@gmail.com"
+        "categorie": [1, 2, 3, 4]
     },
     {
         "id": 10,
-        "nom": "Verchain",
         "prenom": "Raphael",
+        "nom": "Verchain",
+        "email": "raphaelverchain@gmail.com",
         "aGagne": false,
-        "categorie": [
-            1,
-            2,
-            3,
-            4
-        ],
-        "email": "raphaelverchain@gmail.com"
+        "categorie": [1, 2, 3, 4]
     },
     {
         "id": 11,
-        "nom": "Lorthois",
         "prenom": "Aurelien",
+        "nom": "Lorthois",
+        "email": "aurelien.lorthois@u-picardie.fr",
         "aGagne": false,
-        "categorie": [
-            1,
-            2,
-            3,
-            4
-        ],
-        "email": "aurelien.lorthois@u-picardie.fr"
+        "categorie": [1, 2, 3, 4]
     },
     {
         "id": 12,
-        "nom": "Belghazi",
         "prenom": "Ismael",
+        "nom": "Belghazi",
+        "email": "ismaelbelghazi@yahoo.com",
         "aGagne": false,
-        "categorie": [
-            1,
-            2,
-            3
-        ],
-        "email": "ismaelbelghazi@yahoo.com"
+        "categorie": [1, 2, 3]
     },
     {
         "id": 13,
-        "nom": "Duval",
         "prenom": "Ludovic",
+        "nom": "Duval",
+        "email": "ludo.duval02@gmail.com",
         "aGagne": false,
-        "categorie": [
-            1,
-            2,
-            3,
-            4
-        ],
-        "email": "ludo.duval02@gmail.com"
+        "categorie": [1, 2, 3, 4]
     },
     {
         "id": 14,
-        "nom": "Kryzek",
         "prenom": "Lucas",
+        "nom": "Kryzek",
+        "email": "lucas.kryzek28@gmail.com",
         "aGagne": false,
-        "categorie": [
-            1,
-            2,
-            3,
-            4
-        ],
-        "email": "lucas.kryzek28@gmail.com"
+        "categorie": [1, 2, 3, 4]
     },
     {
         "id": 15,
-        "nom": "Lancelin",
         "prenom": "Amelia",
+        "nom": "Lancelin",
+        "email": "amelia.lancelin@u-picardie.fr",
         "aGagne": false,
-        "categorie": [
-            2,
-            4
-        ],
-        "email": "amelia.lancelin@u-picardie.fr"
+        "categorie": [2, 4]
     },
     {
         "id": 16,
-        "nom": "Villarreal",
         "prenom": "Zohra",
+        "nom": "Villarreal",
+        "email": "zohra.villarreal@gmail.com",
         "aGagne": false,
-        "categorie": [
-            1,
-            2
-        ],
-        "email": "zohra.villarreal@gmail.com"
+        "categorie": [1, 2]
     }
 ]

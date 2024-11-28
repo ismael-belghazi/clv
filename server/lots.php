@@ -1,20 +1,37 @@
 <?php
-$filePath = "../data/lots.json";
-if (!file_exists($filePath)) {
-    http_response_code(500);
-    echo json_encode(["error" => "Le fichier lots.json est introuvable."]);
+header('Content-Type: application/json');
+
+$lotFile = '../data/lots.json';
+
+if (!file_exists($lotFile)) {
+    echo json_encode(['error' => 'Fichier lots.json introuvable']);
     exit;
 }
 
-$lots = json_decode(file_get_contents($filePath), true);
-if (json_last_error() !== JSON_ERROR_NONE) {
-    http_response_code(500);
-    echo json_encode(["error" => "Erreur de décodage JSON : " . json_last_error_msg()]);
+$lots = json_decode(file_get_contents($lotFile), true);
+
+//Verif prcq je suis debile
+if ($lots === null) {
+    echo json_encode(['error' => 'Erreur lors du décodage des données JSON']);
     exit;
 }
 
-$dayIndex = date("z") % count($lots);
-$lot = $lots[$dayIndex];
+//A partir de la c pour la date etc
+$jourDuMois = (int)date('d');
 
-header("Content-Type: application/json");
-echo json_encode($lot);
+
+$lotDuJour = null;
+foreach ($lots as $lot) {
+    if ($lot['numero'] === $jourDuMois) {
+        $lotDuJour = $lot;
+        break;
+    }
+}
+
+if ($lotDuJour === null) {
+    echo json_encode(['error' => 'Aucun lot disponible pour aujourd\'hui']);
+    exit;
+}
+
+echo json_encode(['lot' => $lotDuJour], JSON_PRETTY_PRINT);
+?>

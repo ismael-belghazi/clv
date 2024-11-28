@@ -1,25 +1,19 @@
 <?php
-$participants = json_decode(file_get_contents("../data/participants.json"), true);
-$winnersFile = "../data/gagnant.json";
+header('Content-Type: application/json');
 
-if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    $data = json_decode(file_get_contents("php://input"), true);
-    $winnerIds = $data['ids']; 
+$participantsFile = '../data/participants.json';
 
-    foreach ($participants as &$participant) {
-        if (in_array($participant['id'], $winnerIds)) {
-            $participant['aGagne'] = true;
-        }
-    }
-
-    file_put_contents("../data/participants.json", json_encode($participants, JSON_PRETTY_PRINT));
-
-    $today = date("Y-m-d");
-    $winners = file_exists($winnersFile) ? json_decode(file_get_contents($winnersFile), true) : [];
-    $winners[$today] = $winnerIds;
-    file_put_contents($winnersFile, json_encode($winners, JSON_PRETTY_PRINT));
+if (!file_exists($participantsFile)) {
+    echo json_encode(['error' => 'Fichier participants.json introuvable']);
+    exit;
 }
 
-header("Content-Type: application/json");
-echo json_encode($participants); 
+$participants = json_decode(file_get_contents($participantsFile), true);
+
+if ($participants === null) {
+    echo json_encode(['error' => 'Erreur lors du décodage des données JSON']);
+    exit;
+}
+
+echo json_encode(['participants' => $participants], JSON_PRETTY_PRINT);
 ?>
