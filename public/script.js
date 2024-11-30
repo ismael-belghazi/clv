@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded', function () {
             .then(data => {
                 gagnants = data.gagnants || [];
                 jour = data.jour || 1; // Assigner l'ID du jour à partir du fichier
-                loadParticipants(); // Charger aussi les participants
+                loadParticipants();
             })
             .catch(() => gagnants = []);
     }
@@ -52,13 +52,6 @@ document.addEventListener('DOMContentLoaded', function () {
             !participant.aGagne && participant.categorie.includes(lot.categorie)
         );
 
-        if (validParticipants.length === 0) {
-            console.warn('Aucun participant valide pour cette catégorie.');
-            ctx.clearRect(0, 0, canvas.width, canvas.height);
-            winnerNameDisplay.textContent = "Aucun participant pour ce lot.";
-            return;
-        }
-
         const numParticipants = validParticipants.length;
         const arcSize = (2 * Math.PI) / numParticipants;
         const radius = canvas.width / 2;
@@ -69,10 +62,11 @@ document.addEventListener('DOMContentLoaded', function () {
             const startAngle = currentAngle + i * arcSize;
             const endAngle = startAngle + arcSize;
 
+            const colors = ['#d32f2f', '#388e3c', '#d4af37'];
             ctx.beginPath();
             ctx.moveTo(radius, radius);
             ctx.arc(radius, radius, radius, startAngle, endAngle);
-            ctx.fillStyle = i % 2 === 0 ? '#f0a' : '#0af';
+            ctx.fillStyle = colors[i % colors.length];
             ctx.fill();
             ctx.stroke();
 
@@ -113,11 +107,10 @@ document.addEventListener('DOMContentLoaded', function () {
         if (isSpinning || participants.length === 0) return;
 
         isSpinning = true;
-        const spinDuration = 3000; // Temps de rotation en millisecondes
+        const spinDuration = 3000;
         const startTime = Date.now();
-        let targetAngle = 0; // Angle où la roue s'arrêtera
+        let targetAngle = 0;
 
-        // Sélectionner un gagnant et calculer l'angle cible
         const validParticipants = participants.filter(p => !p.aGagne && p.categorie.includes(lot.categorie));
         if (validParticipants.length === 0) {
             console.error("Aucun participant valide pour la catégorie.");
@@ -125,23 +118,19 @@ document.addEventListener('DOMContentLoaded', function () {
             return;
         }
 
-        // Choisir un gagnant au hasard
         const randomIndex = Math.floor(Math.random() * validParticipants.length);
         const winner = validParticipants[randomIndex];
 
-        // Calculer l'angle cible
         const arcSize = (2 * Math.PI) / validParticipants.length;
         targetAngle = (2 * Math.PI) - (randomIndex * arcSize) + arcSize / 2;
 
-        // Ajouter quelques tours complets pour un effet visuel
-        const extraRotations = 3; // Tours complets supplémentaires
+        const extraRotations = 3;
         targetAngle += extraRotations * 2 * Math.PI;
 
-        // Animation de la rotation
         function animate() {
             const elapsed = Date.now() - startTime;
-            const progress = Math.min(elapsed / spinDuration, 1); // Progression de 0 à 1
-            const easing = progress < 0.5 ? 2 * progress ** 2 : -1 + (4 - 2 * progress) * progress; // Accélération/décélération
+            const progress = Math.min(elapsed / spinDuration, 1);
+            const easing = progress < 0.5 ? 2 * progress ** 2 : -1 + (4 - 2 * progress) * progress;
             currentAngle = easing * targetAngle;
 
             drawWheel();
@@ -157,38 +146,65 @@ document.addEventListener('DOMContentLoaded', function () {
         requestAnimationFrame(animate);
     }
 
-// Finaliser le tirage et afficher le gagnant
-function finalizeSpin(winner) {
-    // Afficher le gagnant
-    winnerNameDisplay.textContent = `Gagnant : ${winner.prenom} ${winner.nom}`;
-
-    // Marquer le gagnant comme ayant gagné
-    const participant = participants.find(p => p.id === winner.id);
-    if (participant) participant.aGagne = true;
-
-    // Sauvegarder le gagnant
-    saveWinners([winner]);
-}
-
-// Sauvegarder les gagnants dans gagnant.json
-async function saveWinners(newWinners) {
-    try {
-        await fetch('../server/gagnant.php', {
-            method: 'POST',
-            body: JSON.stringify({ gagnants: newWinners.map(w => ({ id: w.id })) }), // Envoyer seulement l'ID
-            headers: { 'Content-Type': 'application/json' }
-        });
-        console.log("Gagnants sauvegardés avec succès");
-    } catch (error) {
-        console.error("Erreur lors de la sauvegarde des gagnants :", error);
+    function finalizeSpin(winner) {
+        winnerNameDisplay.textContent = `Gagnant : ${winner.prenom} ${winner.nom}`;
+        const participant = participants.find(p => p.id === winner.id);
+        if (participant) participant.aGagne = true;
+        saveWinners([winner]);
     }
-}
 
-
-
+    async function saveWinners(newWinners) {
+        try {
+            await fetch('../server/gagnant.php', {
+                method: 'POST',
+                body: JSON.stringify({ gagnants: newWinners.map(w => ({ id: w.id })) }),
+                headers: { 'Content-Type': 'application/json' }
+            });
+        } catch (error) {
+            console.error("Erreur lors de la sauvegarde des gagnants :", error);
+        }
+    }
 
     loadGagnants();
     loadLot();
 
     document.getElementById('BtnUrgence').addEventListener('click', spinWheel);
+
+    // Effet de neige
+    const snowflakes = [];
+    const snowCanvas = document.createElement('canvas');
+    snowCanvas.width = window.innerWidth;
+    snowCanvas.height = window.innerHeight;
+    snowCanvas.style.position = 'fixed';
+    snowCanvas.style.top = '0';
+    snowCanvas.style.left = '0';
+    snowCanvas.style.pointerEvents = 'none';
+    document.body.appendChild(snowCanvas);
+    const snowCtx = snowCanvas.getContext('2d');
+
+    function createSnowflake() {
+        snowflakes.push({
+            x: Math.random() * snowCanvas.width,
+            y: -10,
+            size: Math.random() * 5 + 2,
+            speed: Math.random() * 3 + 1,
+            opacity: Math.random(),
+        });
+    }
+
+    function updateSnowflakes() {
+        snowCtx.clearRect(0, 0, snowCanvas.width, snowCanvas.height);
+        snowflakes.forEach((flake, i) => {
+            flake.y += flake.speed;
+            if (flake.y > snowCanvas.height) snowflakes.splice(i, 1);
+            snowCtx.globalAlpha = flake.opacity;
+            snowCtx.fillStyle = '#fff';
+            snowCtx.beginPath();
+            snowCtx.arc(flake.x, flake.y, flake.size, 0, 2 * Math.PI);
+            snowCtx.fill();
+        });
+    }
+
+    setInterval(createSnowflake, 100);
+    setInterval(updateSnowflakes, 30);
 });
