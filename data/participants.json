@@ -204,5 +204,454 @@
             1,
             2
         ]
+    },
+    {
+        "id": 17,
+        "prenom": "Mélanie",
+        "nom": "Fontaine",
+        "email": "melanie.fontaine@u-picardie.fr",
+        "aGagne": false,
+        "categorie": [
+            0,
+            1,
+            2,
+            3,
+            4
+        ]
+    },
+    {
+        "id": 18,
+        "prenom": "Zakaria",
+        "nom": "El Kandoussi",
+        "email": "zakariya.elkandoussi@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 19,
+        "prenom": "Hugo",
+        "nom": "Krolak",
+        "email": "hugo.krolak@free.fr",
+        "aGagne": false,
+        "categorie": [
+            0,
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 20,
+        "prenom": "Evan",
+        "nom": "Buiche",
+        "email": "evan.buiche@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            1,
+            2,
+            3,
+            4
+        ]
+    },
+    {
+        "id": 21,
+        "prenom": "Alycia",
+        "nom": "Boudedja",
+        "email": "boudedjaalycia6@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            2,
+            3,
+            4
+        ]
+    },
+    {
+        "id": 22,
+        "prenom": "Sihem",
+        "nom": "Chabane",
+        "email": "chabanesihem18@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            1,
+            2,
+            3,
+            4
+        ]
+    },
+    {
+        "id": 23,
+        "prenom": "Mouloud",
+        "nom": "Ouguenouni",
+        "email": "Ouguenounim@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            2,
+            4
+        ]
+    },
+    {
+        "id": 24,
+        "prenom": "Silviu",
+        "nom": "Stan",
+        "email": "silviustan641@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            1,
+            2,
+            3,
+            4
+        ]
+    },
+    {
+        "id": 25,
+        "prenom": "Lana",
+        "nom": "Macra",
+        "email": "lana.macra041106@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            4
+        ]
+    },
+    {
+        "id": 26,
+        "prenom": "Brée",
+        "nom": "Georges",
+        "email": "georges.bree@orange.fr",
+        "aGagne": false,
+        "categorie": [
+            0,
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 27,
+        "prenom": "Nissa",
+        "nom": "Belkessa",
+        "email": "nissabelkessa@hotmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            1,
+            2,
+            4
+        ]
+    },
+    {
+        "id": 28,
+        "prenom": "Werner",
+        "nom": "Ahouangnivo",
+        "email": "ahouangnivow@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            2,
+            3,
+            4
+        ]
+    },
+    {
+        "id": 29,
+        "prenom": "Marouane",
+        "nom": "Mjoune",
+        "email": "marouane.mjoune1997@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            2
+        ]
+    },
+    {
+        "id": 30,
+        "prenom": "Matheo",
+        "nom": "Dargent",
+        "email": "matheodargent59@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            2,
+            4
+        ]
+    },
+    {
+        "id": 31,
+        "prenom": "Matthias",
+        "nom": "Pissaro",
+        "email": "matthias.pissarro@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 32,
+        "prenom": "Arthur",
+        "nom": "Laune",
+        "email": "Aw394393@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 33,
+        "prenom": "Yahya",
+        "nom": "Ezzairi",
+        "email": "Ezzairi.yahyaa@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 34,
+        "prenom": "Martin",
+        "nom": "Lesieur",
+        "email": "tribu.lesieur1@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            1,
+            2,
+            3,
+            4
+        ]
+    },
+    {
+        "id": 35,
+        "prenom": "Grégoire",
+        "nom": "Duquesnoy",
+        "email": "gregdqsn@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            1,
+            2,
+            4
+        ]
+    },
+    {
+        "id": 36,
+        "prenom": "Marie",
+        "nom": "Humez",
+        "email": "marie.humez@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            4
+        ]
+    },
+    {
+        "id": 37,
+        "prenom": "Romain",
+        "nom": "Cuvilliez",
+        "email": "romain5592@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            2,
+            4
+        ]
+    },
+    {
+        "id": 38,
+        "prenom": "Oumaima",
+        "nom": "Hajjem",
+        "email": "oumaimahajjem1996@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            2,
+            4
+        ]
+    },
+    {
+        "id": 39,
+        "prenom": "Aya",
+        "nom": "Chebli",
+        "email": "chebliaya44@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            1,
+            2,
+            4
+        ]
+    },
+    {
+        "id": 40,
+        "prenom": "Mattéo",
+        "nom": "Rapaccioli",
+        "email": "yukirapaccioli@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            2,
+            4
+        ]
+    },
+    {
+        "id": 41,
+        "prenom": "Hugo",
+        "nom": "Dufour",
+        "email": "Dufourhugo182@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            3
+        ]
+    },
+    {
+        "id": 42,
+        "prenom": "Dylan",
+        "nom": "Satizelle",
+        "email": "dylan.satizelle02680@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            2,
+            4
+        ]
+    },
+    {
+        "id": 43,
+        "prenom": "Jun",
+        "nom": "Du",
+        "email": "Kimon921@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            4
+        ]
+    },
+    {
+        "id": 44,
+        "prenom": "Hafssa",
+        "nom": "Zaimi",
+        "email": "Hafssazaimi20@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            1,
+            2,
+            3,
+            4
+        ]
+    },
+    {
+        "id": 45,
+        "prenom": "Fares",
+        "nom": "Bensi Said",
+        "email": "Faresbsd@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            1,
+            2,
+            3,
+            4
+        ]
+    },
+    {
+        "id": 46,
+        "prenom": "Laila",
+        "nom": "Rajoui",
+        "email": "lailarajoui12@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            1,
+            2,
+            3,
+            4
+        ]
+    },
+    {
+        "id": 47,
+        "prenom": "Moslem",
+        "nom": "Rafrafi",
+        "email": "Moslemrafrafi07@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            1,
+            2,
+            3,
+            4
+        ]
+    },
+    {
+        "id": 48,
+        "prenom": "Thomas",
+        "nom": "Bernard",
+        "email": "thomas.bernard02610@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            1,
+            2,
+            3,
+            4
+        ]
+    },
+    {
+        "id": 49,
+        "prenom": "Océane",
+        "nom": "Gret",
+        "email": "gretoceane9@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 50,
+        "prenom": "Estelle",
+        "nom": "Burlet",
+        "email": "estelle.burlet@u-picardie.fr",
+        "aGagne": false,
+        "categorie": [
+            0,
+            1,
+            2,
+            3,
+            4
+        ]
+    },
+    {
+        "id": 51,
+        "prenom": "Lilia",
+        "nom": "Touaibia",
+        "email": "touaibialilia@gmail.com",
+        "aGagne": false,
+        "categorie": [
+            0,
+            2,
+            4
+        ]
     }
 ]

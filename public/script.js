@@ -157,9 +157,6 @@ document.addEventListener('DOMContentLoaded', function () {
         requestAnimationFrame(animate);
     }
 
-    // Finaliser le tirage et afficher le gagnant
-    // Finaliser le tirage et afficher le gagnant
-// Finaliser le tirage et afficher le gagnant
 // Finaliser le tirage et afficher le gagnant
 function finalizeSpin(winner) {
     // Afficher le gagnant
