@@ -130,7 +130,7 @@ document.addEventListener('DOMContentLoaded', function () {
             <h2>🎉 Félicitations ! 🎉</h2>
             <p>Nom Gagnant : ${winner.nom}</p>
             <p>Prénom Gagnant : ${winner.prenom}</p>
-            <p>Contacte-nous pour récuperer ton lot!</p>
+            <p>Regarde ta boite mail pour récuperer ton lot!</p>
             <button class="close-popup">Fermer</button>
         </div>
     `;
