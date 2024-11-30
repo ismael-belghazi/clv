@@ -1,39 +1,43 @@
-/* Style général */
 body {
     font-family: 'Times New Roman', Times, serif;
     margin: 0;
     padding: 0;
-    background: linear-gradient(135deg, #e0eafc, #cfdef3);
+    background: url('../fond/fond.png') no-repeat center center fixed;
+    background-size: cover;
     display: flex;
     flex-direction: column;
     min-height: 100vh;
 }
 
-/* Header */
 header {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 15px 30px;
+    background: linear-gradient(90deg, #e74c3c, #c0392b); 
     color: #fff;
-    background: #333; /* Couleur par défaut */
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
-    border-bottom: 3px solid #007bff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2); 
+    border-bottom: 3px solid #007bff; 
 }
 
-header h1 {
+h1 {
     margin: 0;
-    font-size: 28px;
-    letter-spacing: 1px;
+    font-size: 36px;
+    letter-spacing: 2px;
+    text-align: center;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    padding: 10px 0;
 }
 
 #logo {
     width: 80px;
     height: 80px;
     object-fit: cover;
-    border-radius: 50%;
-    border: 2px solid #fff;
-    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+    border-radius: 50%; 
+    border: 2px solid #fff; 
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5); 
 }
 
 #logoclub {
@@ -43,73 +47,71 @@ header h1 {
     border-radius: 5px;
 }
 
-/* Main */
 main {
-    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     flex: 1;
     padding: 20px;
-    background: rgba(255, 255, 255, 0.8);
+    background: rgba(255, 255, 255, 0.8); 
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
     border-radius: 10px;
     margin: 20px auto;
-    width: 90%;
+    width: 90%; 
     max-width: 800px;
+}
+
+#wheel-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 10px;
 }
 
 #wheel {
     border: 5px solid #444;
     border-radius: 50%;
-    margin: 20px auto;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-    transition: transform 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); 
+    transition: transform 0.3s ease; 
 }
 
 #wheel:hover {
-    transform: scale(1.05);
+    transform: scale(1.05); 
 }
 
-#lot-name, #winner-name {
-    font-size: 20px;
-    margin: 20px 0;
-    color: #333;
-    font-weight: bold;
-    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.1);
-}
-
-/* Bouton */
 #BtnUrgence {
     padding: 12px 25px;
     font-size: 16px;
     color: #fff;
-    background: linear-gradient(90deg, #007bff, #0056b3);
+    background: linear-gradient(90deg, #007bff, #0056b3); 
     border: none;
     border-radius: 50px;
+    margin-top: 40px;
     cursor: pointer;
-    margin-top: 20px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); 
     transition: background 0.3s ease, transform 0.3s ease;
 }
 
 #BtnUrgence:hover {
-    background: linear-gradient(90deg, #0056b3, #003f7f);
-    transform: scale(1.1);
+    background: linear-gradient(90deg, #0056b3, #003f7f); 
+    transform: scale(1.1); 
 }
 
 #BtnUrgence:disabled {
     background: #ccc;
     cursor: not-allowed;
-    box-shadow: none;
+    box-shadow: none; 
 }
 
-/* Footer */
 footer {
+    background: linear-gradient(90deg, #e74c3c, #c0392b); 
     color: #fff;
     text-align: center;
     padding: 15px 30px;
-    background: #333; /* Couleur par défaut */
     box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.2);
-    border-top: 3px solid #007bff;
-    margin-top: auto;
+    border-top: 3px solid #007bff; 
+    margin-top: auto; 
 }
 
 footer h2 {
@@ -121,24 +123,23 @@ footer h2 {
 #sponsors {
     display: flex;
     justify-content: center;
-    gap: 30px;
+    gap: 30px; 
 }
 
 #sponsors img {
     width: 80px;
     height: auto;
     border-radius: 10px;
-    border: 2px solid #fff;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    border: 2px solid #fff; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); 
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 #sponsors img:hover {
-    transform: scale(1.1);
-    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    transform: scale(1.1); 
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3); 
 }
 
-/* Media query */
 @media (max-width: 600px) {
     header h1 {
         font-size: 20px;
@@ -160,4 +161,41 @@ footer h2 {
     #sponsors img {
         width: 60px;
     }
+}
+
+
+
+/* POP UP */
+
+.winner-popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    border: 2px solid #FFD700;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    z-index: 1000;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.winner-popup .popup-content {
+    margin: 0;
+}
+
+.winner-popup .close-popup {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background-color: #FF4500;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.winner-popup .close-popup:hover {
+    background-color: #d32f2f;
 }

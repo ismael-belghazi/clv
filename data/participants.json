@@ -207,7 +207,7 @@
     },
     {
         "id": 17,
-        "prenom": "Mélanie",
+        "prenom": "M\u00e9lanie",
         "nom": "Fontaine",
         "email": "melanie.fontaine@u-picardie.fr",
         "aGagne": false,
@@ -325,7 +325,7 @@
     },
     {
         "id": 26,
-        "prenom": "Brée",
+        "prenom": "Br\u00e9e",
         "nom": "Georges",
         "email": "georges.bree@orange.fr",
         "aGagne": false,
@@ -440,7 +440,7 @@
     },
     {
         "id": 35,
-        "prenom": "Grégoire",
+        "prenom": "Gr\u00e9goire",
         "nom": "Duquesnoy",
         "email": "gregdqsn@gmail.com",
         "aGagne": false,
@@ -501,7 +501,7 @@
     },
     {
         "id": 40,
-        "prenom": "Mattéo",
+        "prenom": "Matt\u00e9o",
         "nom": "Rapaccioli",
         "email": "yukirapaccioli@gmail.com",
         "aGagne": false,
@@ -617,7 +617,7 @@
     },
     {
         "id": 49,
-        "prenom": "Océane",
+        "prenom": "Oc\u00e9ane",
         "nom": "Gret",
         "email": "gretoceane9@gmail.com",
         "aGagne": false,
