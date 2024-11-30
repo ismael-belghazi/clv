@@ -3,7 +3,7 @@ body {
     font-family: 'Times New Roman', Times, serif;
     margin: 0;
     padding: 0;
-    background: linear-gradient(135deg, #e0eafc, #cfdef3); /* Dégradé doux */
+    background: linear-gradient(135deg, #e0eafc, #cfdef3);
     display: flex;
     flex-direction: column;
     min-height: 100vh;
@@ -15,25 +15,25 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 15px 30px;
-    background: #222;
     color: #fff;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2); /* Ombre subtile */
-    border-bottom: 3px solid #007bff; /* Accent de couleur */
+    background: #333; /* Couleur par défaut */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    border-bottom: 3px solid #007bff;
 }
 
 header h1 {
     margin: 0;
     font-size: 28px;
-    letter-spacing: 1px; /* Espacement du texte */
+    letter-spacing: 1px;
 }
 
 #logo {
     width: 80px;
     height: 80px;
     object-fit: cover;
-    border-radius: 50%; /* Logo arrondi */
-    border: 2px solid #fff; /* Bordure blanche autour du logo */
-    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5); /* Halo léger */
+    border-radius: 50%;
+    border: 2px solid #fff;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
 }
 
 #logoclub {
@@ -48,11 +48,11 @@ main {
     text-align: center;
     flex: 1;
     padding: 20px;
-    background: rgba(255, 255, 255, 0.8); /* Fond semi-transparent */
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Ombre autour du contenu */
-    border-radius: 10px; /* Coins arrondis */
+    background: rgba(255, 255, 255, 0.8);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
     margin: 20px auto;
-    width: 90%; /* Centré et adaptatif */
+    width: 90%;
     max-width: 800px;
 }
 
@@ -60,12 +60,12 @@ main {
     border: 5px solid #444;
     border-radius: 50%;
     margin: 20px auto;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Ombre subtile */
-    transition: transform 0.3s ease; /* Animation au survol */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
 }
 
 #wheel:hover {
-    transform: scale(1.05); /* Agrandir légèrement au survol */
+    transform: scale(1.05);
 }
 
 #lot-name, #winner-name {
@@ -73,7 +73,7 @@ main {
     margin: 20px 0;
     color: #333;
     font-weight: bold;
-    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.1); /* Effet de texte */
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.1);
 }
 
 /* Bouton */
@@ -81,35 +81,35 @@ main {
     padding: 12px 25px;
     font-size: 16px;
     color: #fff;
-    background: linear-gradient(90deg, #007bff, #0056b3); /* Dégradé de bouton */
+    background: linear-gradient(90deg, #007bff, #0056b3);
     border: none;
-    border-radius: 50px; /* Bouton arrondi */
+    border-radius: 50px;
     cursor: pointer;
     margin-top: 20px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Ombre pour profondeur */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
     transition: background 0.3s ease, transform 0.3s ease;
 }
 
 #BtnUrgence:hover {
-    background: linear-gradient(90deg, #0056b3, #003f7f); /* Changement de couleur au survol */
-    transform: scale(1.1); /* Agrandissement au survol */
+    background: linear-gradient(90deg, #0056b3, #003f7f);
+    transform: scale(1.1);
 }
 
 #BtnUrgence:disabled {
     background: #ccc;
     cursor: not-allowed;
-    box-shadow: none; /* Retirer l'ombre si désactivé */
+    box-shadow: none;
 }
 
 /* Footer */
 footer {
-    background: #222;
     color: #fff;
     text-align: center;
     padding: 15px 30px;
-    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.2); /* Ombre subtile */
-    border-top: 3px solid #007bff; /* Accent de couleur */
-    margin-top: auto; /* Pousse le footer en bas */
+    background: #333; /* Couleur par défaut */
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.2);
+    border-top: 3px solid #007bff;
+    margin-top: auto;
 }
 
 footer h2 {
@@ -121,24 +121,24 @@ footer h2 {
 #sponsors {
     display: flex;
     justify-content: center;
-    gap: 30px; /* Espacement entre les sponsors */
+    gap: 30px;
 }
 
 #sponsors img {
     width: 80px;
     height: auto;
     border-radius: 10px;
-    border: 2px solid #fff; /* Bordure blanche */
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Ombre subtile */
+    border: 2px solid #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 #sponsors img:hover {
-    transform: scale(1.1); /* Agrandir au survol */
-    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3); /* Accentuer l'ombre */
+    transform: scale(1.1);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
 }
 
-/* Media query pour écrans plus petits */
+/* Media query */
 @media (max-width: 600px) {
     header h1 {
         font-size: 20px;
