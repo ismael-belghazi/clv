@@ -25,77 +25,80 @@ document.addEventListener('DOMContentLoaded', function () {
             const response = await fetch('../server/lots.php');
             const data = await response.json();
             lot = data.lot || {};
+            drawWheel();  // Re-dessiner la roue après avoir chargé le lot
         } catch (error) {
             console.error('Erreur de chargement du lot :', error);
         }
     }
 
     // Dessiner la roue
-    function drawWheel() {
-        const validParticipants = participants.filter(participant => !participant.aGagne);
-        const numParticipants = validParticipants.length;
-        const arcSize = (2 * Math.PI) / numParticipants;
-        const radius = canvas.width / 2;
+    // Filtrage des participants dans la fonction drawWheel
+function drawWheel() {
+    const validParticipants = participants.filter(participant => 
+        !participant.aGagne && participant.categorie.includes(lot.categorie)); // Vérification si la catégorie du lot est incluse dans la liste des catégories du participant
+    const numParticipants = validParticipants.length;
+    const arcSize = (2 * Math.PI) / numParticipants;
+    const radius = canvas.width / 2;
 
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
 
-        validParticipants.forEach((participant, i) => {
-            const startAngle = currentAngle + i * arcSize;
-            const endAngle = startAngle + arcSize;
+    validParticipants.forEach((participant, i) => {
+        const startAngle = currentAngle + i * arcSize;
+        const endAngle = startAngle + arcSize;
 
-            // Couleurs alternées
-            ctx.beginPath();
-            ctx.moveTo(radius, radius);
-            ctx.arc(radius, radius, radius, startAngle, endAngle);
-            ctx.fillStyle = i % 3 === 0 ? '#FFD700' : (i % 3 === 1 ? '#FF4500' : '#32CD32');
-            ctx.fill();
-            ctx.stroke();
+        // Couleurs alternées
+        ctx.beginPath();
+        ctx.moveTo(radius, radius);
+        ctx.arc(radius, radius, radius, startAngle, endAngle);
+        ctx.fillStyle = i % 3 === 0 ? '#FFD700' : (i % 3 === 1 ? '#FF4500' : '#32CD32');
+        ctx.fill();
+        ctx.stroke();
 
-            // Affichage des ID
-            ctx.save();
-            ctx.translate(radius, radius);
-            ctx.rotate(startAngle + arcSize / 2);
-            ctx.textAlign = 'right';
-            ctx.font = '14px Arial';
-            ctx.fillStyle = '#fff';
-            ctx.fillText(participant.id, radius - 10, 5);
-            ctx.restore();
-        });
+        // Affichage des ID
+        ctx.save();
+        ctx.translate(radius, radius);
+        ctx.rotate(startAngle + arcSize / 2);
+        ctx.textAlign = 'right';
+        ctx.font = '14px Arial';
+        ctx.fillStyle = '#fff';
+        ctx.fillText(participant.id, radius - 10, 5);
+        ctx.restore();
+    });
+}
 
-    }
+// Filtrage des participants dans la fonction spinWheel
+function spinWheel() {
+    if (isSpinning || participants.length === 0) return;
 
- 
-    // Lancer la roue
-    function spinWheel() {
-        if (isSpinning || participants.length === 0) return;
+    isSpinning = true;
+    const spinDuration = 3000;
+    const startTime = Date.now();
+    const validParticipants = participants.filter(participant => 
+        !participant.aGagne && participant.categorie.includes(lot.categorie)); // Vérification si la catégorie du lot est incluse dans la liste des catégories du participant
+    const randomIndex = Math.floor(Math.random() * validParticipants.length);
+    const winner = validParticipants[randomIndex];
+    const arcSize = (2 * Math.PI) / validParticipants.length;
+    const targetAngle = (2 * Math.PI) - randomIndex * arcSize + arcSize / 2 + 3 * 2 * Math.PI;
 
-        isSpinning = true;
-        const spinDuration = 3000;
-        const startTime = Date.now();
-        const validParticipants = participants.filter(p => !p.aGagne);
-        const randomIndex = Math.floor(Math.random() * validParticipants.length);
-        const winner = validParticipants[randomIndex];
-        const arcSize = (2 * Math.PI) / validParticipants.length;
-        const targetAngle = (2 * Math.PI) - randomIndex * arcSize + arcSize / 2 + 3 * 2 * Math.PI;
+    function animate() {
+        const elapsed = Date.now() - startTime;
+        const progress = Math.min(elapsed / spinDuration, 1);
+        const easing = progress < 0.5 ? 2 * progress ** 2 : -1 + (4 - 2 * progress) * progress;
+        currentAngle = easing * targetAngle;
 
-        function animate() {
-            const elapsed = Date.now() - startTime;
-            const progress = Math.min(elapsed / spinDuration, 1);
-            const easing = progress < 0.5 ? 2 * progress ** 2 : -1 + (4 - 2 * progress) * progress;
-            currentAngle = easing * targetAngle;
+        drawWheel();
 
-            drawWheel();
-
-            if (progress < 1) {
-                requestAnimationFrame(animate);
-            } else {
-                finalizeSpin(winner);
-                isSpinning = false;
-            }
+        if (progress < 1) {
+            requestAnimationFrame(animate);
+        } else {
+            finalizeSpin(winner);
+            isSpinning = false;
         }
-
-        requestAnimationFrame(animate);
     }
+
+    requestAnimationFrame(animate);
+}
+
 
     // Finaliser le tirage
     function finalizeSpin(winner) {
@@ -120,29 +123,29 @@ document.addEventListener('DOMContentLoaded', function () {
         }
         drawWheel();
     }
- //pop up gagant
 
-function showWinnerPopup(winner) {
-    console.log('Affichage de la pop-up pour le gagnant :', winner);
-    const popup = document.createElement('div');
-    popup.classList.add('winner-popup');
-    popup.innerHTML = `
-        <div class="popup-content">
-            <h2>🎉 Félicitations ! 🎉</h2>
-            <p>Nom Gagnant : ${winner.prenom}</p>
-            <p>Rendez-vous à 18h pour récupérer votre lot !</p>
-            <button class="close-popup">Fermer</button>
-        </div>
-    `;
-    document.body.appendChild(popup);
+    // Pop-up du gagnant
+    function showWinnerPopup(winner) {
+        console.log('Affichage de la pop-up pour le gagnant :', winner);
+        const popup = document.createElement('div');
+        popup.classList.add('winner-popup');
+        popup.innerHTML = `
+            <div class="popup-content">
+                <h2>🎉 Félicitations ! 🎉</h2>
+                <p>Nom Gagnant : ${winner.nom}</p>
+                <p>Prénom Gagnant : ${winner.prenom}</p>
+                <p>Rendez-vous à 18h pour récupérer votre lot !</p>
+                <button class="close-popup">Fermer</button>
+            </div>
+        `;
+        document.body.appendChild(popup);
 
-    const closeButton = popup.querySelector('.close-popup');
-    closeButton.addEventListener('click', () => {
-        console.log('Pop-up fermée');
-        popup.remove();
-    });
-}
-
+        const closeButton = popup.querySelector('.close-popup');
+        closeButton.addEventListener('click', () => {
+            console.log('Pop-up fermée');
+            popup.remove();
+        });
+    }
 
     // Charger les données initiales
     loadParticipants();
@@ -150,43 +153,41 @@ function showWinnerPopup(winner) {
 
     document.getElementById('BtnUrgence').addEventListener('click', spinWheel);
 
+    // Effet de neige
+    const snowflakes = [];
+    const snowCanvas = document.createElement('canvas');
+    snowCanvas.width = window.innerWidth;
+    snowCanvas.height = window.innerHeight;
+    snowCanvas.style.position = 'fixed';
+    snowCanvas.style.top = '0';
+    snowCanvas.style.left = '0';
+    snowCanvas.style.pointerEvents = 'none';
+    document.body.appendChild(snowCanvas);
+    const snowCtx = snowCanvas.getContext('2d');
 
+    function createSnowflake() {
+        snowflakes.push({
+            x: Math.random() * snowCanvas.width,
+            y: -10,
+            size: Math.random() * 5 + 2,
+            speed: Math.random() * 3 + 1,
+            opacity: Math.random(),
+        });
+    }
 
-        // Effet de neige
-        const snowflakes = [];
-        const snowCanvas = document.createElement('canvas');
-        snowCanvas.width = window.innerWidth;
-        snowCanvas.height = window.innerHeight;
-        snowCanvas.style.position = 'fixed';
-        snowCanvas.style.top = '0';
-        snowCanvas.style.left = '0';
-        snowCanvas.style.pointerEvents = 'none';
-        document.body.appendChild(snowCanvas);
-        const snowCtx = snowCanvas.getContext('2d');
-    
-        function createSnowflake() {
-            snowflakes.push({
-                x: Math.random() * snowCanvas.width,
-                y: -10,
-                size: Math.random() * 5 + 2,
-                speed: Math.random() * 3 + 1,
-                opacity: Math.random(),
-            });
-        }
-    
-        function updateSnowflakes() {
-            snowCtx.clearRect(0, 0, snowCanvas.width, snowCanvas.height);
-            snowflakes.forEach((flake, i) => {
-                flake.y += flake.speed;
-                if (flake.y > snowCanvas.height) snowflakes.splice(i, 1);
-                snowCtx.globalAlpha = flake.opacity;
-                snowCtx.fillStyle = '#fff';
-                snowCtx.beginPath();
-                snowCtx.arc(flake.x, flake.y, flake.size, 0, 2 * Math.PI);
-                snowCtx.fill();
-            });
-        }
-    
-        setInterval(createSnowflake, 100);
-        setInterval(updateSnowflakes, 30);
+    function updateSnowflakes() {
+        snowCtx.clearRect(0, 0, snowCanvas.width, snowCanvas.height);
+        snowflakes.forEach((flake, i) => {
+            flake.y += flake.speed;
+            if (flake.y > snowCanvas.height) snowflakes.splice(i, 1);
+            snowCtx.globalAlpha = flake.opacity;
+            snowCtx.fillStyle = '#fff';
+            snowCtx.beginPath();
+            snowCtx.arc(flake.x, flake.y, flake.size, 0, 2 * Math.PI);
+            snowCtx.fill();
+        });
+    }
+
+    setInterval(createSnowflake, 100);
+    setInterval(updateSnowflakes, 30);
 });

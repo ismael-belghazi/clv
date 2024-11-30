@@ -210,7 +210,7 @@
         "prenom": "M\u00e9lanie",
         "nom": "Fontaine",
         "email": "melanie.fontaine@u-picardie.fr",
-        "aGagne": false,
+        "aGagne": true,
         "categorie": [
             0,
             1,
