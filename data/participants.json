@@ -39,7 +39,7 @@
         "id": 4,
         "prenom": "Tom",
         "nom": "Vesleau",
-        "email": "tom.vesleau@gmail.com",
+        "email": "tom.vesleau1@gmail.com",
         "aGagne": false,
         "categorie": [
             0,
@@ -207,10 +207,10 @@
     },
     {
         "id": 17,
-        "prenom": "M\u00e9lanie",
+        "prenom": "Melanie",
         "nom": "Fontaine",
         "email": "melanie.fontaine@u-picardie.fr",
-        "aGagne": true,
+        "aGagne": false,
         "categorie": [
             0,
             1,
@@ -617,7 +617,7 @@
     },
     {
         "id": 49,
-        "prenom": "Oc\u00e9ane",
+        "prenom": "Oceane",
         "nom": "Gret",
         "email": "gretoceane9@gmail.com",
         "aGagne": false,

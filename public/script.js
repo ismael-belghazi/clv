@@ -32,73 +32,69 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     // Dessiner la roue
-    // Filtrage des participants dans la fonction drawWheel
-function drawWheel() {
-    const validParticipants = participants.filter(participant => 
-        !participant.aGagne && participant.categorie.includes(lot.categorie)); // Vérification si la catégorie du lot est incluse dans la liste des catégories du participant
-    const numParticipants = validParticipants.length;
-    const arcSize = (2 * Math.PI) / numParticipants;
-    const radius = canvas.width / 2;
+    function drawWheel() {
+        const validParticipants = participants.filter(participants => !participants.aGagne && participants.categorie.includes(lot.categorie)); 
+        const numParticipants = validParticipants.length;
+        const arcSize = (2 * Math.PI) / numParticipants;
+        const radius = canvas.width / 2;
 
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
 
-    validParticipants.forEach((participant, i) => {
-        const startAngle = currentAngle + i * arcSize;
-        const endAngle = startAngle + arcSize;
+        validParticipants.forEach((participant, i) => {
+            const startAngle = currentAngle + i * arcSize;
+            const endAngle = startAngle + arcSize;
 
-        // Couleurs alternées
-        ctx.beginPath();
-        ctx.moveTo(radius, radius);
-        ctx.arc(radius, radius, radius, startAngle, endAngle);
-        ctx.fillStyle = i % 3 === 0 ? '#FFD700' : (i % 3 === 1 ? '#FF4500' : '#32CD32');
-        ctx.fill();
-        ctx.stroke();
+            // Couleurs alternées
+            ctx.beginPath();
+            ctx.moveTo(radius, radius);
+            ctx.arc(radius, radius, radius, startAngle, endAngle);
+            ctx.fillStyle = i % 3 === 0 ? '#FFD700' : (i % 3 === 1 ? '#FF4500' : '#32CD32');
+            ctx.fill();
+            ctx.stroke();
 
-        // Affichage des ID
-        ctx.save();
-        ctx.translate(radius, radius);
-        ctx.rotate(startAngle + arcSize / 2);
-        ctx.textAlign = 'right';
-        ctx.font = '14px Arial';
-        ctx.fillStyle = '#fff';
-        ctx.fillText(participant.id, radius - 10, 5);
-        ctx.restore();
-    });
-}
-
-// Filtrage des participants dans la fonction spinWheel
-function spinWheel() {
-    if (isSpinning || participants.length === 0) return;
-
-    isSpinning = true;
-    const spinDuration = 3000;
-    const startTime = Date.now();
-    const validParticipants = participants.filter(participant => 
-        !participant.aGagne && participant.categorie.includes(lot.categorie)); // Vérification si la catégorie du lot est incluse dans la liste des catégories du participant
-    const randomIndex = Math.floor(Math.random() * validParticipants.length);
-    const winner = validParticipants[randomIndex];
-    const arcSize = (2 * Math.PI) / validParticipants.length;
-    const targetAngle = (2 * Math.PI) - randomIndex * arcSize + arcSize / 2 + 3 * 2 * Math.PI;
-
-    function animate() {
-        const elapsed = Date.now() - startTime;
-        const progress = Math.min(elapsed / spinDuration, 1);
-        const easing = progress < 0.5 ? 2 * progress ** 2 : -1 + (4 - 2 * progress) * progress;
-        currentAngle = easing * targetAngle;
-
-        drawWheel();
-
-        if (progress < 1) {
-            requestAnimationFrame(animate);
-        } else {
-            finalizeSpin(winner);
-            isSpinning = false;
-        }
+            // Affichage des ID
+            ctx.save();
+            ctx.translate(radius, radius);
+            ctx.rotate(startAngle + arcSize / 2);
+            ctx.textAlign = 'right';
+            ctx.font = '14px Arial';
+            ctx.fillStyle = '#fff';
+            ctx.fillText(participant.id, radius - 10, 5);
+            ctx.restore();
+        });
     }
 
-    requestAnimationFrame(animate);
-}
+    // Lancer la roue
+    function spinWheel() {
+        if (isSpinning || participants.length === 0) return;
 
+        isSpinning = true;
+        const spinDuration = 3000;
+        const startTime = Date.now();
+        const validParticipants = participants.filter(participants => !participants.aGagne && participants.categorie.includes(lot.categorie));        
+        const randomIndex = Math.floor(Math.random() * validParticipants.length);
+        const winner = validParticipants[randomIndex];
+        const arcSize = (2 * Math.PI) / validParticipants.length;
+        const targetAngle = (2 * Math.PI) - randomIndex * arcSize + arcSize / 2 + 3 * 2 * Math.PI;
+
+        function animate() {
+            const elapsed = Date.now() - startTime;
+            const progress = Math.min(elapsed / spinDuration, 1);
+            const easing = progress < 0.5 ? 2 * progress ** 2 : -1 + (4 - 2 * progress) * progress;
+            currentAngle = easing * targetAngle;
+
+            drawWheel();
+
+            if (progress < 1) {
+                requestAnimationFrame(animate);
+            } else {
+                finalizeSpin(winner);
+                isSpinning = false;
+            }
+        }
+
+        requestAnimationFrame(animate);
+    }
 
     // Finaliser le tirage
     function finalizeSpin(winner) {
@@ -130,14 +126,16 @@ function spinWheel() {
         const popup = document.createElement('div');
         popup.classList.add('winner-popup');
         popup.innerHTML = `
-            <div class="popup-content">
-                <h2>🎉 Félicitations ! 🎉</h2>
-                <p>Nom Gagnant : ${winner.nom}</p>
-                <p>Prénom Gagnant : ${winner.prenom}</p>
-                <p>Rendez-vous à 18h pour récupérer votre lot !</p>
-                <button class="close-popup">Fermer</button>
-            </div>
-        `;
+        <div class="popup-content">
+            <h2>🎉 Félicitations ! 🎉</h2>
+            <p>Nom Gagnant : ${winner.nom}</p>
+            <p>Prénom Gagnant : ${winner.prenom}</p>
+            <p>Contacte-nous pour récuperer ton lot!</p>
+            <button class="close-popup">Fermer</button>
+        </div>
+    `;
+    
+        ;
         document.body.appendChild(popup);
 
         const closeButton = popup.querySelector('.close-popup');
