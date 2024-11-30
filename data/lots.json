@@ -91,8 +91,8 @@
     },
     {
         "numero": 16,
-        "nom": "Montre connectée",
-        "categorie": 2,
+        "nom": "Carte cadeau Fnac",
+        "categorie": 4,
         "Nbr_gagnants": 1
     },
     {
@@ -133,14 +133,14 @@
     },
     {
         "numero": 23,
-        "nom": "Carte cadeau Fnac",
-        "categorie": 4,
+        "nom": "Raspberry Pi 4",
+        "categorie": 1,
         "Nbr_gagnants": 1
     },
     {
-        "numero": 29,
-        "nom": "Raspberry Pi 4",
-        "categorie": 1,
+        "numero": 30,
+        "nom": "Montre connectée",
+        "categorie": 2,
         "Nbr_gagnants": 1
     }
 ]
